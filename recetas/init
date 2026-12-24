@@ -1,0 +1,11 @@
+#!/bin/sh
+PATH=/sbin:/usr/sbin:/bin:/usr/bin
+export PATH
+
+mount -t proc proc /proc
+mount -t sysfs sysfs /sys
+mount -t devtmpfs devtmpfs /dev
+hostname -F /etc/hostname
+
+echo "Si lees esto, tu OS arranco"
+exec setsid cttyhack sh

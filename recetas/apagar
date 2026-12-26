@@ -1,0 +1,4 @@
+#!/bin/sh
+sync
+mount -o remount,ro /
+poweroff -f

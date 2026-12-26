@@ -4,7 +4,10 @@ export PATH
 
 mount -t proc proc /proc
 mount -t sysfs sysfs /sys
-mount -t devtmpfs devtmpfs /dev
+if [ ! -c /dev/null ]; then
+    mount -t devtmpfs devtmpfs /dev
+fi
+
 hostname -F /etc/hostname
 
 echo "Si lees esto, tu OS arranco"

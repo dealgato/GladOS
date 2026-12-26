@@ -1,4 +1,4 @@
-fuentes/
-construir/
-raiz/
-salida/
+fuentes/*
+construir/*
+raiz/*
+salida/*
